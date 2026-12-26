@@ -1,122 +1,133 @@
 
-# Hi, I'm Niharika Kuraku
+<h1 align="center">Hi, I'm Niharika Kuraku 👋</h1>
 
-### Data Science Student | Aspiring Data Engineer | Developer
+<h3 align="center">Data Science Student | Aspiring Data Engineer | Developer</h3>
 
-I am a B.Tech Data Science student passionate about building practical technology solutions, working with data, and developing software applications.
+<p align="center">
+  <img src="https://img.shields.io/badge/Data%20Science-Student-1E3A5F?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Developer-Blue-2563EB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Always-Learning-60A5FA?style=for-the-badge" />
+</p>
 
-I enjoy learning new technologies, solving problems, and turning ideas into useful projects.
+<p align="center">
+  Building practical solutions through technology, data and continuous learning.
+</p>
 
 ---
 
-## About Me
+## 👩‍💻 About Me
 
-- 🎓 B.Tech in Data Science (2024–2028)
+- 🎓 B.Tech student in **Data Science (2024–2028)**
 - 🏫 Vignan's Nirula Institute of Technology and Science for Women
-- 💻 Interested in Software Development, Data Analytics, and AI/ML
+- 💻 Interested in Software Development, Data Analytics and AI/ML
 - 📊 Exploring Data Engineering and Machine Learning
-- 🚀 Focused on building real-world projects and improving my technical skills
+- 🚀 Enjoy building practical projects and learning new technologies
+- 🌱 Continuously improving my programming and problem-solving skills
 
 ---
 
-## Technical Skills
+## 🛠️ Technical Skills
 
-**Programming Languages**
-- Python
-- Java
-- C
-- SQL
+### Programming Languages
 
-**Frameworks & Technologies**
-- Django
-- FastAPI
-- React
-- REST APIs
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
+  <img src="https://img.shields.io/badge/SQL-2563EB?style=for-the-badge&logo=postgresql&logoColor=white" />
+</p>
 
-**Data Science & Analytics**
-- Pandas
-- Scikit-learn
-- Data Analysis
-- Machine Learning
+### Frameworks & Development
 
-**Tools**
-- Git
-- GitHub
-- VS Code
-- Google Colab
-- Jupyter Notebook
+<p>
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/REST%20API-2563EB?style=for-the-badge" />
+</p>
+
+### Data Science & Analytics
+
+<p>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Machine%20Learning-1E40AF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Data%20Analytics-2563EB?style=for-the-badge" />
+</p>
+
+### Tools
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" />
+</p>
 
 ---
 
-## Projects
+## 🚀 Featured Projects
 
-### 1. SkillTrack
-**Interactive Learning and Skill Development Platform**
+### 1. SkillTrack – Learning & Skill Development Platform
 
-A learning platform that provides structured learning paths, lessons, quizzes, and personal progress tracking.
+A full-stack learning platform featuring structured learning paths, lessons, quizzes and personal progress tracking.
 
 **Technologies:** React, Vite, Django, Django REST Framework
 
-[View Project Repository](https://github.com/niharika549/SkillTrack)
-
----
+- 🌐 [Live Application](https://skilltrack-app-psi.vercel.app)
+- 💻 [Source Code](https://github.com/niharika549/SkillTrack)
 
 ### 2. AI Government Complaint Portal
-**Public Grievance Management System**
 
-A web-based platform designed to help citizens submit and manage complaints related to public services such as sanitation, roads, electricity, and other civic issues.
+A web-based civic complaint management platform for reporting public service issues such as sanitation, roads and electricity.
 
-**Technologies:** Python, Django, HTML, CSS
+**Technology:** Python, Django
 
-[View Project Repository](https://github.com/niharika549/AI-Gov-Complaint-Portal)
+- 💻 [Source Code](https://github.com/niharika549/AI-Gov-Complaint-Portal)
 
----
+### 3. SkillAlign – Smart India Hackathon 2026
 
-### 3. SkillAlign
-**Smart India Hackathon Project – Team ZENITH**
+A team project developed by **Team ZENITH**, associated with SIH 2026 Problem Statement PS 26134.
 
-A project developed as part of Smart India Hackathon 2026, focused on skill alignment and related solutions.
+**Technologies:** Python, FastAPI, Expo
 
-**Technologies:** Python, FastAPI
+- 💻 [Source Code](https://github.com/niharika549/SIH)
 
-[View Project Repository](https://github.com/niharika549/SIH)
+### 4. Quantum-Enhanced Digital Payment Fraud Detection
 
----
+A team-based project exploring digital payment fraud detection through data-driven techniques.
 
-### 4. Quantum Fraud Detection
-**Fraud Detection Project – Team HACKFORGE**
+**Domain:** Data Science, Fraud Detection, Quantum Computing
 
-A project exploring fraud detection using data-driven techniques.
+- 💻 [Source Code](https://github.com/niharika549/Quantum-Enhanced-Digital-Payment-Fraud-Detection)
 
-**Area:** Data Science, Machine Learning
+### 5. AI-Powered Debt Relief & Financial Recovery
 
-[Find Project in My Repositories](https://github.com/niharika549?tab=repositories)
+A web application designed to help users assess their financial situation, analyze debts and plan repayments.
 
----
+**Technologies:** FastAPI, JavaScript
 
-### 5. Nassau Candy Profitability Analysis
-**Business Data Analytics Project**
+- 💻 [Source Code](https://github.com/niharika549/AI-Powered-Debt-Relief-Financial-Recovery)
 
-An analytics project focused on exploring business sales and profitability data to identify useful patterns and insights.
+### 6. Nassau Candy – Product Line Profitability Analysis
 
-**Area:** Data Analytics, Data Visualization
+A business analytics project exploring product-level sales, profitability and business performance.
 
-[Find Project in My Repositories](https://github.com/niharika549?tab=repositories)
+**Domain:** Data Analytics, Business Intelligence
 
----
+- 💻 [Find Project Repository](https://github.com/niharika549?tab=repositories)
 
-### 6. Care Transition Analytics
-**Healthcare Data Analytics Project**
+### 7. Care Transition Analytics
 
-A data analytics project focused on exploring healthcare transition data and identifying meaningful insights.
+A healthcare data analytics project focused on exploring care transition data and identifying meaningful insights.
 
-**Area:** Data Analytics
+**Domain:** Healthcare Analytics, Data Analysis
 
-[Find Project in My Repositories](https://github.com/niharika549?tab=repositories)
+- 💻 [Find Project Repository](https://github.com/niharika549?tab=repositories)
 
 ---
 
-## Education
+## 🎓 Education
 
 **Bachelor of Technology – Data Science**
 
@@ -126,11 +137,19 @@ Vignan's Nirula Institute of Technology and Science for Women
 
 ---
 
-## Connect With Me
+## 📫 Connect With Me
 
-- **GitHub:** [github.com/niharika549](https://github.com/niharika549)
-- **LinkedIn:** [linkedin.com/in/niharika-kuraku-6903b0386](https://linkedin.com/in/niharika-kuraku-6903b0386)
+<p>
+  <a href="https://github.com/niharika549">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://linkedin.com/in/niharika-kuraku-6903b0386">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-*Always learning. Always building. Always improving.*
+<p align="center">
+  <i>Always learning. Always building. Always improving.</i>
+</p>
