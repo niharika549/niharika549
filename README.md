@@ -15,7 +15,7 @@
 
 ---
 
-<h2 align="left" style="color:#1E3A5F;">👩‍💻 About Me</h2>
+<h2 align="left">👩‍💻 About Me</h2>
 
 - 🎓 B.Tech student in **Data Science (2024–2028)**
 - 🏫 Vignan's Nirula Institute of Technology and Science for Women
@@ -143,7 +143,7 @@ Vignan's Nirula Institute of Technology and Science for Women
   <a href="https://github.com/niharika549">
     <img src="https://img.shields.io/badge/GitHub-1E3A5F?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="https://linkedin.com/in/niharika-kuraku-6903b0386">
+  <a href="https://www.linkedin.com/in/niharika-kuraku-6903b0386/">
     <img src="https://img.shields.io/badge/LinkedIn-1E3A5F?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
