@@ -1,81 +1,124 @@
 
-<div align="center">
-
-# Hi, I'm Niharika Kuraku 👋
+# Hi, I'm Niharika Kuraku
 
 ### Data Science Student | Aspiring Data Engineer | Developer
 
-Building practical solutions through technology, data and continuous learning.
+I am a B.Tech Data Science student passionate about building practical technology solutions, working with data, and developing software applications.
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/niharika549)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/niharika-kuraku-6903b0386)
-
-</div>
+I enjoy learning new technologies, solving problems, and turning ideas into useful projects.
 
 ---
 
-## 👩‍💻 About Me
+## About Me
 
-- 🎓 B.Tech student in **Data Science** (2024–2028).
-- 💻 Interested in Software Development, Data Analytics and AI/ML.
-- 📊 Passionate about transforming data into meaningful insights.
-- 🚀 Building real-world projects and improving my technical skills.
-- 🌱 Currently learning Data Engineering and advanced Python.
-- 🎯 Goal: Become a skilled Data Engineer and work on impactful technology.
+- 🎓 B.Tech in Data Science (2024–2028)
+- 🏫 Vignan's Nirula Institute of Technology and Science for Women
+- 💻 Interested in Software Development, Data Analytics, and AI/ML
+- 📊 Exploring Data Engineering and Machine Learning
+- 🚀 Focused on building real-world projects and improving my technical skills
 
 ---
 
-## 🛠️ Technical Skills
+## Technical Skills
 
 **Programming Languages**
+- Python
+- Java
+- C
+- SQL
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+**Frameworks & Technologies**
+- Django
+- FastAPI
+- React
+- REST APIs
 
-**Web Development & Frameworks**
+**Data Science & Analytics**
+- Pandas
+- Scikit-learn
+- Data Analysis
+- Machine Learning
 
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-
-**Tools & Technologies**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+**Tools**
+- Git
+- GitHub
+- VS Code
+- Google Colab
+- Jupyter Notebook
 
 ---
 
-## 🚀 Featured Projects
+## Projects
 
 ### 1. SkillTrack
-A skill-based learning platform with structured roadmaps, quizzes and progress tracking.
+**Interactive Learning and Skill Development Platform**
 
-**Tech:** React, Vite, Django, Django REST Framework
+A learning platform that provides structured learning paths, lessons, quizzes, and personal progress tracking.
 
-[View Project](https://github.com/niharika549/SkillTrack)
+**Technologies:** React, Vite, Django, Django REST Framework
 
-### 2. AI Government Complaint Portal
-A complaint management platform for reporting and tracking public service issues.
-
-**Tech:** Python, Django, AI
-
-[View Project](https://github.com/niharika549/AI-Gov-Complaint-Portal)
-
-### 3. SkillAlign
-A skill alignment project developed as part of a Smart India Hackathon project.
-
-**Tech:** Python, FastAPI
-
-[View Project](https://github.com/niharika549/SIH)
+[View Project Repository](https://github.com/niharika549/SkillTrack)
 
 ---
 
-## 🎓 Education
+### 2. AI Government Complaint Portal
+**Public Grievance Management System**
 
-**B.Tech – Data Science**
+A web-based platform designed to help citizens submit and manage complaints related to public services such as sanitation, roads, electricity, and other civic issues.
+
+**Technologies:** Python, Django, HTML, CSS
+
+[View Project Repository](https://github.com/niharika549/AI-Gov-Complaint-Portal)
+
+---
+
+### 3. SkillAlign
+**Smart India Hackathon Project – Team ZENITH**
+
+A project developed as part of Smart India Hackathon 2026, focused on skill alignment and related solutions.
+
+**Technologies:** Python, FastAPI
+
+[View Project Repository](https://github.com/niharika549/SIH)
+
+---
+
+### 4. Quantum Fraud Detection
+**Fraud Detection Project – Team HACKFORGE**
+
+A project exploring fraud detection using data-driven techniques.
+
+**Area:** Data Science, Machine Learning
+
+[Find Project in My Repositories](https://github.com/niharika549?tab=repositories)
+
+---
+
+### 5. Nassau Candy Profitability Analysis
+**Business Data Analytics Project**
+
+An analytics project focused on exploring business sales and profitability data to identify useful patterns and insights.
+
+**Area:** Data Analytics, Data Visualization
+
+[Find Project in My Repositories](https://github.com/niharika549?tab=repositories)
+
+---
+
+### 6. Care Transition Analytics
+**Healthcare Data Analytics Project**
+
+A data analytics project focused on exploring healthcare transition data and identifying meaningful insights.
+
+**Area:** Data Analytics
+
+[Find Project in My Repositories](https://github.com/niharika549?tab=repositories)
+
+---
+
+## Education
+
+**Bachelor of Technology – Data Science**
 
 Vignan's Nirula Institute of Technology and Science for Women
 
@@ -83,31 +126,11 @@ Vignan's Nirula Institute of Technology and Science for Women
 
 ---
 
-## 📊 GitHub Statistics
+## Connect With Me
 
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=niharika549&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=niharika549&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=niharika549&theme=tokyonight&hide_border=true)
-
-</div>
+- **GitHub:** [github.com/niharika549](https://github.com/niharika549)
+- **LinkedIn:** [linkedin.com/in/niharika-kuraku-6903b0386](https://linkedin.com/in/niharika-kuraku-6903b0386)
 
 ---
 
-## 📫 Connect With Me
-
-- **GitHub:** [@niharika549](https://github.com/niharika549)
-- **LinkedIn:** [Niharika Kuraku](https://linkedin.com/in/niharika-kuraku-6903b0386)
-
----
-
-<div align="center">
-
-### ✨ Learn • Build • Improve • Repeat
-
-*Thanks for visiting my profile!*
-
-</div>
+*Always learning. Always building. Always improving.*
